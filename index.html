@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Portfólio do Erick Jacquin</title>
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, cursive;
+    background-image: url(img/jajajajaja.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #eee;
+    margin: 0;
+    padding: 20px 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+  }
+
+  .container {
+    max-width: 900px;
+    width: 95%;
+    background-color: rgba(0,0,0,0.75);
+    border-radius: 12px;
+    padding: 30px 40px;
+    box-shadow: 0 0 40px rgba(255,255,255,0.2);
+  }
+
+  h1 { text-align: center;
+     font-size: 2.8rem;
+     margin-bottom: 30px;
+      text-shadow: 0 0 6px #813dff; }
+  h2 { border-bottom: 2px solid #813dff;
+     padding-bottom: 8px;
+      margin-bottom: 20px;
+       font-size: 2rem; }
+  h3 { margin-top: 20px; color: #cbb8ff; }
+
+  .sobre {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .sobre-texto { flex: 1 1 60%; }
+
+  .sobre-texto p { margin: 5px 0 15px 0;
+     font-size: 1.1rem;
+      line-height: 1.4; }
+
+  .habilidades ul { list-style: inside disc;
+     padding-left: 0;
+      margin: 0 0 30px 0; color: #ddd; }
+  .habilidades li { margin-bottom: 8px;
+     line-height: 1.4; }
+
+  .foto { flex: 1 1 35%; 
+    max-width: 370px;
+     border-radius: 15px;
+     box-shadow: 0 0 20px #813dffaa;
+      display: block; }
+
+  .receitas { margin-top: 40px; }
+  .receitas input[type="checkbox"]
+   { display: none; }
+
+  .receitas label {
+    display: flex;
+     align-items: center;
+      justify-content: center;
+    width: 250px;
+     height: 230px;
+    background-image: url(img/nhenhenhe.jpg);
+    background-size: cover;
+     background-position: center;
+      background-repeat: no-repeat;
+    color: #000; text-shadow: 2px 2px 0 rgb(255,255,255);
+    font-family: "Comic Sans MS", cursive;
+     font-size: 1.2rem;
+    margin-bottom: 42px;
+     border-radius: 42px;
+      cursor: pointer;
+    box-shadow: 0 0 15px #813dffcc;
+    transition: box-shadow 0.3s ease, opacity 0.3s ease;
+    user-select: none; text-align: center;
+  }
+
+  .receitas label:hover { opacity: 0.85; box-shadow: 0 0 25px #b38cff; }
+
+  .receitas p {
+    display: none;
+    max-width: 700px;
+    margin-left: 40px;
+    margin-bottom: 30px;
+    padding-left: 20px;
+    border-left: 3px solid #813dff;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #ddd;
+    text-shadow: 0 0 3px #00000066;
+  }
+
+  .receitas input[type="checkbox"]:checked + label + p { display: block; }
+
+  .separator { border-top: 2px solid #813dff; margin: 30px 0; }
+
+  .links {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .links a button {
+    background-color: transparent;
+    border: none;
+    border-radius: 8px;
+    padding: 78px 28px;
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0);
+    font-family: cursive;
+    cursor: pointer;
+  }
+
+  .insta { background-image: url(img/naaaaaa.png);
+     background-size: 240% 90%;
+      background-position: center;
+      background-repeat: no-repeat; }
+  .youtube { background-image: url(img/youtube.png);
+     background-size: 100% 70%;
+      background-position: center;
+       background-repeat: no-repeat; }
+
+  @media (max-width: 600px) {
+    .sobre { flex-direction: column;
+       align-items: center; }
+    .foto { max-width: 90%;
+       margin: 20px auto 0 auto; }
+    .receitas label { width: 100%;
+       height: 120px;
+        font-size: 1rem;
+         margin-bottom: 25px; }
+    .receitas input[type="checkbox"]:checked + label + p { margin-left: 20px; max-width: 100%; }
+    .links { flex-direction: column;
+       gap: 15px; }
+
+    .links a button { width: 100%;
+       padding: 12px 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Portfólio do Erick Jacquin</h1>
+
+  <section class="sobre">
+    <div class="sobre-texto">
+      <h2>Sobre Erick Jacquin:</h2>
+
+      <h3>Nome:</h3>
+      <p>Erick Jacquin</p>
+
+      <h3>Idade:</h3>
+      <p>60 aninhos</p>
+
+      <h3>Data de nascimento:</h3>
+      <p>09/12/1964</p>
+
+      <div class="habilidades">
+        <h3>Habilidades:</h3>
+        <ul>
+          <li>Culinária francesa clássica: mestre nas técnicas tradicionais da gastronomia francesa, como molhos, massas e confeitaria.</li>
+          <li>Inovação: adapta receitas clássicas com toques modernos e criativos.</li>
+          <li>Ensino e comunicação: ótimo em explicar receitas e técnicas de forma clara em programas de TV e cursos.</li>
+          <li>Gestão de cozinha: experiência em administrar restaurantes renomados e coordenar equipes.</li>
+          <li>Avaliação crítica: jurado exigente em reality shows como MasterChef Brasil, com olho clínico para detalhes e sabores.</li>
+          <li>Versatilidade: transita entre pratos simples do dia a dia e alta gastronomia com igual maestria.</li>
+          <li>Conhecimento técnico: domina técnicas como temperagem, cocção perfeita e apresentações elegantes.</li>
+        </ul>
+      </div>
+    </div>
+
+    <img class="foto" src="img/jacão.webp" alt="Foto de Erick Jacquin">
+  </section>
+
+  <section class="receitas">
+    <h2>Receitas</h2>
+
+    <input type="checkbox" id="receita1" />
+    <label for="receita1">Omelete francês clássico (técnica refinada)</label>
+    <p>
+      Tudo começa com a delicadeza — sério mesmo, o chef diz que é preciso uma dose de amor para dar certo! Então, com calma e cuidado, quebre três ovos em uma tigela.<br>
+      Adicione o creme de leite fresco, sal e pimenta preta ralada na hora. Misture com delicadeza.<br>
+      Em uma frigideira de teflon, coloque manteiga gelada, despeje a mistura e mexa até formar estrutura.<br>
+      Movimente a frigideira como um chef, sem deixar passar do ponto. Sirva cremosa com cebolete picada. <a href="https://www.youtube.com/watch?v=b-aZFYxPi1Y">nhaaaaaaaaaaa</a>
+    </p>
+
+    <input type="checkbox" id="receita2" />
+    <label for="receita2">Bolo de frutas vermelhas</label>
+    <p>
+      Bata ovos e açúcar até formar um zabaglione. Acrescente farinha peneirada delicadamente.<br>
+      Asse por 10 minutos, recheie com creme pâtissiere e molhe com xarope de licor de laranja.<br>
+      Decore com chantilly firme e framboesas. <a href="https://www.youtube.com/watch?v=zUQkoTVDRLU">nhaaaaaaaa</a>
+    </p>
+
+    <input type="checkbox" id="receita3" />
+    <label for="receita3">Salada de frutas com chá gelado</label>
+    <p>
+      Escolha frutas da estação, corte uniformemente e sirva gelada.<br>
+      Prepare chá de camomila com gengibre, limão e frutas vermelhas.<br>
+      Sirva em taça bonita e finalize com o chá pouco antes de servir. <a href="https://www.youtube.com/watch?v=U0-KPGNJ2SA">nhaaaaaaaaaaaaa</a>
+    </p>
+  </section>
+
+  <div class="separator"></div>
+
+  <section class="links">
+    <a class="insta" href="https://www.instagram.com/erickjacquin" target="_blank" rel="noopener noreferrer">
+      <button>Instagram</button>
+    </a>
+    <a class="youtube" href="https://www.youtube.com/@ErickJacquin" target="_blank" rel="noopener noreferrer">
+      <button>YouTube</button>
+    </a>
+  </section>
+
+</div>
+
+</body>
+</html>
